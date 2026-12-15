@@ -1,0 +1,367 @@
+
+:root {
+    --background: #090d18;
+    --surface: #111827;
+    --surface-light: #182235;
+    --primary: #6366f1;
+    --primary-light: #818cf8;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #263247;
+    --success: #34d399;
+    --danger: #fb7185;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.header {
+    border-bottom: 1px solid var(--border);
+    background: rgba(9, 13, 24, 0.9);
+}
+
+.header-content {
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.logo-icon {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    color: white;
+}
+
+.highlight {
+    color: var(--primary-light);
+}
+
+.header-tag {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+/* HERO */
+
+.hero {
+    padding: 85px 0 65px;
+}
+
+.eyebrow,
+.section-number {
+    color: var(--primary-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    line-height: 1.15;
+    margin: 18px 0;
+    letter-spacing: -2px;
+}
+
+.hero p {
+    color: var(--text-muted);
+    max-width: 600px;
+    font-size: 15px;
+}
+
+/* SEÇÕES */
+
+.section {
+    margin-bottom: 75px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 26px;
+    margin: 8px 0 4px;
+}
+
+.section-heading p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+/* CARDS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.stat-card,
+.panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.stat-card span {
+    display: block;
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.stat-card strong {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.panel h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* FORMULÁRIOS */
+
+.search-form {
+    display: flex;
+    align-items: end;
+    gap: 15px;
+}
+
+.input-group {
+    flex: 1;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--background);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.input-group input:focus {
+    border-color: var(--primary-light);
+}
+
+button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* RESULTADOS */
+
+.status {
+    min-height: 25px;
+    margin-top: 15px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.status.error {
+    color: var(--danger);
+}
+
+.result-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.result-item {
+    background: var(--surface-light);
+    border-radius: 9px;
+    padding: 13px;
+}
+
+.result-item dt {
+    color: var(--text-muted);
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.result-item dd {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* HISTÓRICO E LISTAS */
+
+.history {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid var(--border);
+}
+
+.data-list {
+    list-style: none;
+}
+
+.data-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.data-list li:last-child {
+    border-bottom: none;
+}
+
+/* POKÉDEX */
+
+.pokemon-result {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.pokemon-card {
+    width: 100%;
+    max-width: 350px;
+    padding: 25px;
+    text-align: center;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+.pokemon-card img {
+    width: 170px;
+    height: 170px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.pokemon-card h3 {
+    font-size: 23px;
+    text-transform: capitalize;
+    margin: 10px 0;
+}
+
+.pokemon-types {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.type-badge {
+    padding: 5px 14px;
+    border-radius: 20px;
+    background: #3730a3;
+    color: #e0e7ff;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 25px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .header-tag {
+        font-size: 9px;
+    }
+
+    .hero {
+        padding: 60px 0 45px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-form button {
+        width: 100%;
+    }
+
+    .result-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card strong {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projeto de consumo de APIs com JavaScript: buscador de CEP e Mini Pokédex.">
+    <title>DevLab | APIs & JavaScript</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <span class="logo-icon">D</span>
+                <span>Dev<span class="highlight">Lab</span></span>
+            </a>
+
+            <span class="header-tag">JAVASCRIPT • SEMANA 05</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="eyebrow">DESENVOLVIMENTO WEB</span>
+            <h1>Explorando dados,<br><span class="highlight">APIs e JavaScript.</span></h1>
+            <p>Uma aplicação prática de manipulação de dados, programação assíncrona e integração com APIs externas.</p>
+        </section>
+
+        <!-- PARTE 1: PEDIDOS -->
+        <section class="section" id="pedidos">
+            <div class="section-heading">
+                <div>
+                    <span class="section-number">01 / MANIPULAÇÃO DE DADOS</span>
+                    <h2>Resumo de pedidos</h2>
+                    <p>Validação, filtragem e cálculo de faturamento.</p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <article class="stat-card">
+                    <span>Total de pedidos pagos</span>
+                    <strong id="total-pedidos">0</strong>
+                </article>
+
+                <article class="stat-card">
+                    <span>Faturamento total</span>
+                    <strong id="faturamento">R$ 0,00</strong>
+                </article>
+            </div>
+
+            <div class="panel">
+                <h3>Pedidos aprovados</h3>
+                <ul id="lista-pedidos" class="data-list"></ul>
+            </div>
+        </section>
+
+        <!-- PARTE 2: BUSCADOR DE CEP -->
+        <section class="section" id="cep">
+            <div class="section-heading">
+                <div>
+                    <span class="section-number">02 / CONSUMO DE API</span>
+                    <h2>Buscador de CEP</h2>
+                    <p>Encontre informações de qualquer endereço brasileiro.</p>
+                </div>
+            </div>
+
+            <div class="panel">
+                <form id="form-cep" class="search-form">
+                    <div class="input-group">
+                        <label for="input-cep">Digite o CEP</label>
+                        <input
+                            type="text"
+                            id="input-cep"
+                            placeholder="Ex: 65010000"
+                            maxlength="9"
+                            autocomplete="postal-code"
+                        >
+                    </div>
+
+                    <button type="submit" id="btn-cep">
+                        Buscar endereço
+                    </button>
+                </form>
+
+                <p id="status-cep" class="status" aria-live="polite"></p>
+
+                <dl id="resultado-cep" class="result-grid"></dl>
+
+                <div class="history">
+                    <h3>Histórico de pesquisas</h3>
+                    <ul id="historico-cep" class="data-list"></ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PARTE 3: POKEDEX -->
+        <section class="section" id="pokedex">
+            <div class="section-heading">
+                <div>
+                    <span class="section-number">03 / DESAFIO EXTRA</span>
+                    <h2>Mini Pokédex</h2>
+                    <p>Descubra informações sobre seus Pokémon favoritos.</p>
+                </div>
+            </div>
+
+            <div class="panel">
+                <form id="form-pokemon" class="search-form">
+                    <div class="input-group">
+                        <label for="input-pokemon">Nome do Pokémon</label>
+                        <input
+                            type="text"
+                            id="input-pokemon"
+                            placeholder="Ex: pikachu"
+                            autocomplete="off"
+                        >
+                    </div>
+
+                    <button type="submit" id="btn-pokemon">
+                        Buscar Pokémon
+                    </button>
+                </form>
+
+                <p id="status-pokemon" class="status" aria-live="polite"></p>
+
+                <div id="resultado-pokemon" class="pokemon-result"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Desenvolvido com JavaScript • Desenvolvimento Web • Semana 05</p>
+    </footer>
+
+</body>
+</html>
